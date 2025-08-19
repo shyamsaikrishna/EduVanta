@@ -1,0 +1,8 @@
+node_modules
+.env
+.env.local
+apps/**/.env
+apps/**/.env.local
+dist
+.next
+coverage
